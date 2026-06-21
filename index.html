@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tests and Work</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <!-- Header que se oculta al scrollear --> 
+    <header class="header-scroll">
+        <div class="logo-container">
+            <h1 class="titulo-pro">Test <span>Work</span></h1>
+            <p class="subtitulo">Descargar recursos, precionando sobre ellos</p>
+        </div>
+    </header>
+
+    <main class="contenedor-grid">  <!-- Pruebas impresoras --> 
+
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-1')">
+            <div class="img-fondo" style="background-image: url('img/IC.jpg');"></div>
+            <div class="info-cristal"><h3>Prueba Color</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-2')">
+            <div class="img-fondo" style="background-image: url('img/IBK.jpg');"></div>
+            <div class="info-cristal"><h3>Prueba BK</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-3')">
+            <div class="img-fondo" style="background-image: url('img/PDC.jpg');"></div>
+            <div class="info-cristal"><h3>Prueba de Patrones de Colores</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-4')">
+            <div class="img-fondo" style="background-image: url('img/FT.jpg');"></div>
+            <div class="info-cristal"><h3> Prueba de rostros</h3></div>
+        </div>
+
+         <!-- Drivers y apps --> 
+
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-5')">
+            <div class="img-fondo" style="background-image: url('img/LO.png');"></div>
+            <div class="info-cristal"><h3>Office ISO</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-6')">
+            <div class="img-fondo" style="background-image: url('img/LW.jpg');"></div>
+            <div class="info-cristal"><h3>Activacion de Oficce y Windows </h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-7')">
+            <div class="img-fondo" style="background-image: url('img/LA.jpg');"></div>
+            <div class="info-cristal"><h3>Antivirus</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-8')">
+            <div class="img-fondo" style="background-image: url('img/LWR.jpg');"></div>
+            <div class="info-cristal"><h3>Winrar Premium</h3></div>
+        </div>
+       <!--  <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-9')">
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400');"></div>
+            <div class="info-cristal"><h3>Notas de Clase</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-10')"> 
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1500673922987-e212871fec22?w=400');"></div>
+            <div class="info-cristal"><h3>Biodiversidad ITVO</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-11')">
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400');"></div>
+            <div class="info-cristal"><h3>Reciclaje</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-12')">
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1532187863486-abf9d39d9995?w=400');"></div>
+            <div class="info-cristal"><h3>Especies MX</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-13')">
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400');"></div>
+            <div class="info-cristal"><h3>Mi Gatita 🐾</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-14')">
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?w=400');"></div>
+            <div class="info-cristal"><h3>Taekwondo</h3></div>
+        </div>
+        <div class="tarjeta animate-in" style="--delay: 0.1s" onclick="abrirSeccion('modal-15')">
+            <div class="img-fondo" style="background-image: url('https://images.unsplash.com/photo-1434493907317-a46b53b81846?w=400');"></div>
+            <div class="info-cristal"><h3>Metas 2026</h3></div>
+        </div> -->
+    </main>
+
+    <!-- Modales ------------------------------------------------------------------------------------------------------------------------------>
+
+     <div id="modal-1" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-1')">&times;</span>
+            <h2>Prueba Color</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1nP9rn0p5ICLKPivsQCJ9DkczaKmkaS0_/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+    
+     <div id="modal-2" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-2')">&times;</span>
+            <h2>Prueba BK</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1TQKw7Wpu84A1idlrV0Puh4QMmOGOcvq9/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-3" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-3')">&times;</span>
+            <h2>Prueba de Patrones de Colores</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-4" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-4')">&times;</span>
+            <h2>Prueba de rostros</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/10Le6cBAV2wYnElzZNVZLAqx3gNeKRAME/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-5" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-5')">&times;</span>
+            <h2>Office ISO</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-6" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-6')">&times;</span>
+            <h2>Activación de Office y Windows</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+         </div>
+     </div>
+
+     <div id="modal-7" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-7')">&times;</span>
+            <h2>Antivirus</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-8" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-8')">&times;</span>
+            <h2>Winrar Premium</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+    <!--  <div id="modal-9" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-9')">&times;</span>
+            <h2>🖨️ Centro de Impresión</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+         </div>
+     </div>
+
+     <div id="modal-10" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-10')">&times;</span>
+            <h2>🖨️ Centro de Impresión</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-11" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-11')">&times;</span>
+            <h2>🖨️ Centro de Impresión</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+         </div>
+     </div>
+
+     <div id="modal-12" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-12')">&times;</span>
+            <h2>🖨️ Centro de Impresión</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-13" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-13')">&times;</span>
+            <h2>🖨️ Centro de Impresión</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-14" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-14')">&times;</span>
+            <h2>A</h2>
+             <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+
+     <div id="modal-15" class="modal-overlay">
+         <div class="modal-content">
+            <span class="cerrar" onclick="cerrarSeccion('modal-15')">&times;</span>
+            <h2>Activador Office y Windows</h2>
+              <p style="margin-top: 10px; margin-bottom: 30px; color: #d1d1d6;"> Descarga desde aquí los recursos y hojas de prueba. </p>
+              <div style="display: flex; justify-content: center;">
+              <a href="https://drive.google.com/file/d/1Wvz1Res_dpAnQT0UCEfLwG5XOA_GyYE1/view?usp=drive_link" target="_blank" style="text-decoration: none;"> 
+              <button style="padding: 12px 35px; font-size: 1.1rem; border-radius: 50px; border: none; background: #ffffff; color: #000; font-weight: 700; cursor: pointer; transition: transform 0.2s;"> Descargar</button>
+              </a>
+            </div>
+        </div>
+    </div>
+ -->
+     <script>
+        // Estas son las funciones que ya tenías para abrir y cerrar con el mouse
+        function abrirSeccion(id) { 
+            document.getElementById(id).classList.add('active'); 
+        }
+        function cerrarSeccion(id) { 
+            document.getElementById(id).classList.remove('active'); 
+        }
+
+        // ✨ EL TRUCAZO PARA LA TECLA ESCAPE ✨
+        // Ponemos a la página a escuchar el teclado
+        document.addEventListener('keydown', function(evento) {
+            
+            // Si la tecla que apachurran es el 'Escape'...
+            if (evento.key === 'Escape') {
+                
+                // Buscamos todas las ventanas que estén abiertas en ese momento
+                let ventanasAbiertas = document.querySelectorAll('.modal-overlay.active');
+                
+                // Y las cerramos quitándoles la clase 'active'
+                ventanasAbiertas.forEach(function(ventana) {
+                    ventana.classList.remove('active');
+                });
+            }
+        });
+    </script>
+     </body>
+ </html>

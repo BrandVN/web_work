@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, system-ui, sans-serif;
+}
+
+body {
+    background: #000;
+    background-image: radial-gradient(circle at 50% 0%, #1a1a1a, #000);
+    min-height: 100vh;
+    color: white;
+}
+
+/* --- HEADER QUE SE OCULTA AL BAJAR --- */
+.header-scroll {
+    padding: 80px 20px;
+    text-align: center;
+    background: transparent; /* Se mezcla con el fondo */
+}
+
+.logo-container { display: flex; flex-direction: column; align-items: center; }
+
+.badge {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 15px;
+}
+
+.titulo-pro {
+    font-size: 4.5rem;
+    font-weight: 800;
+    letter-spacing: -4px;
+    background: linear-gradient(to bottom, #fff 40%, #555 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.titulo-pro span { font-weight: 200; letter-spacing: -2px; }
+
+.subtitulo { color: #86868b; font-size: 1.2rem; margin-top: 10px; }
+
+/* --- GRID DE 4 POR VISTA --- */
+.contenedor-grid {
+    display: grid;
+    /* Aquí forzamos las 4 columnas */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    padding: 0 40px 80px 40px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.tarjeta {
+    height: 280px; /* Un poco más bajas para que quepan bien */
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    background: #1c1c1e;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.tarjeta:hover {
+    transform: scale(1.03);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.img-fondo {
+    width: 100%; height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.6; /* Un poco más oscuro para que se lea el texto */
+    transition: 0.5s;
+}
+
+.tarjeta:hover .img-fondo { opacity: 0.8; transform: scale(1.1); }
+
+.info-cristal {
+    position: absolute;
+    inset: 0; /* Ocupa toda la tarjeta */
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+
+.info-cristal h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+}
+
+/* --- ANIMACIONES --- */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-in {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: var(--delay);
+}
+
+/* --- RESPONSIVO (Para que no se rompa en celular) --- */
+@media (max-width: 1024px) { .contenedor-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { 
+    .contenedor-grid { grid-template-columns: 1fr; }
+    .titulo-pro { font-size: 2.5rem; }
+}
+
+/* Estilos de modal (igual que antes) */
+.modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.9); backdrop-filter: blur(20px);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 2000; opacity: 0; pointer-events: none; transition: 0.3s;
+}
+.modal-overlay.active { opacity: 1; pointer-events: auto; }
+.modal-content {
+    background: #1c1c1e; padding: 40px; border-radius: 30px;
+    width: 90%; max-width: 500px; border: 1px solid #333;
+}
+.cerrar { float: right; cursor: pointer; font-size: 25px; }
